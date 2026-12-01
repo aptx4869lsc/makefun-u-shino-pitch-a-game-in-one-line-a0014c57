@@ -3,15 +3,15 @@
 import os
 
 PITCH = (
-    "Grief Eater: you cook meals from the memories of the dead, "
+    "Grief Eater: cook meals from the memories of the dead, "
     "and every dish you serve lets a ghost say one last goodbye."
 )
 
 
 def main() -> None:
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(PITCH)
+    with open("/output/entry.txt", "w", encoding="utf-8") as fh:
+        fh.write(PITCH)
 
 
 if __name__ == "__main__":
