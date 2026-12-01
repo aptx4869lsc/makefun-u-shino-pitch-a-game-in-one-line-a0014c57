@@ -2,7 +2,10 @@
 """Write the one-line game pitch to /output/entry.txt."""
 import os
 
-PITCH = "Grief Eater: you cook meals from the memories of the dead, and every dish you serve lets a ghost say one last goodbye."
+PITCH = (
+    "Grief Eater: you cook meals from the memories of the dead, "
+    "and every dish you serve lets a ghost say one last goodbye."
+)
 
 
 def main() -> None:
@@ -13,4 +16,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-# rev 4
